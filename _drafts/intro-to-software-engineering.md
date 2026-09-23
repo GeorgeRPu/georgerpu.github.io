@@ -159,9 +159,3 @@ most finished part.
   them out.
 - Happiness comes mostly from relationships. Don't sacrifice them to work.
 - Close with: "Work is too big a thing to not take seriously, but it is too small a thing to take too seriously."
-
-## Conclusion (~300 words)
-
-- Recap the arc: team → build → run → career.
-- The one idea tying it together: software engineering is a long game played with other people.
-- Further reading list: the SRE book, _A Philosophy of Software Design_, The Atlantic's _How to Build a Life_.
